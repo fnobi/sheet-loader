@@ -18,7 +18,7 @@
   },
   "homepage": "https://github.com/fnobi/sheet-loader",
   "dependencies": {
-    "google-auth-library": "^10.9.0",
+    "google-auth-library": "^11.4.1",
     "google-spreadsheet": "^5.3.0"
   }
 }
